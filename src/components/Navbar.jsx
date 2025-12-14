@@ -10,6 +10,7 @@ export const Navbar = (props) => {
     return (
         <>
             {user ? 'User is Logged in' : <button onClick={login}>Login</button>}
+            <br />
             <Profile />
         </>
     )

@@ -17,6 +17,7 @@ function App() {
       <AuthProvider>
         <Navbar theme={theme} />
       </AuthProvider>
+      <br />
       <Sidebar />
       <Settings theme={theme} setTheme={setTheme} />
     </>
